@@ -1,0 +1,14 @@
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   aria-label="dorder"
+   role="img"
+   viewBox="0 0 300 300">
+   <g>
+   <!-- <circle cx="200" cy="200" r="200"/> -->
+    <path
+       fill="#5faffa"
+       d="M 0 0 L 100 0 c 200 0 200 300 0 300 l -100 0 L 0 0" />
+       <circle cx="120" cy="150" r="80" fill="#fff" fill-opacity="0.7"/>
+    </g>
+</svg>
